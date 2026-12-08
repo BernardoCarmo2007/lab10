@@ -1,30 +1,24 @@
 import MagiaDoJSX from '@/app/MagiaDoJSX/MagiaDoJSX'
 import Saudacao from '@/app/Saudacao/Saudacao'
 import Contador from '@/app/contador10/contador10'
-import contador10 from '@/app/contador10/contador10'
-
+import Produtos from '@/app/produtos/produtos'
 export default function HomePage() {
 
   return (
     <>
-      <h2>Innnterfaces Web Modernas</h2>
-      <p>O que aprendeste até agora (HTML, CSS, JavaScript) 
-        será agora potenciado pelo React & Next.js.</p>
-      <p>React é uma biblioteca JS para construir interfaces de utilizador (UI) através de componentes.</p>
+      <h2>LOJA DEISI</h2>
         <section>
                 <h2>Contador</h2>
                 <div className="bg-blue-300 px-2 py-4 rounded-xl">
                     <p>
-                      Lab 10 Ex 1 contador
+                      LOJA 
                     </p>
                     
                     
                 </div>
             </section>
-      <MagiaDoJSX />
-
-      <Saudacao />
-      <Contador />
+    
+      <Produtos />
     </>
   )
 }
